@@ -1,0 +1,105 @@
+*{
+    box-sizing:border-box;
+}
+body{
+    margin: o;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background: #eeeeee;
+}
+h1{
+    text-align: center;
+    font-size: 3rem;
+}
+
+header{
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    width: 90%;
+   /*border: 1px solid red; */
+    margin:auto auto;
+}
+
+input{
+    height:120px;
+    font-size: 2rem;
+    width: 80%;
+    text-align: center;
+    
+}
+
+button.add{
+    width: 20%;
+    cursor: pointer;
+    background: green;
+    color: white;
+    font-weight: bold;
+    border: none;
+    height: 120px;
+    border-top-right-radius: 10px;   
+    border-bottom-right-radius: 10px ;
+}
+
+main{
+    display: flex;
+    flex-flow: row wrap;
+    width: 90%;
+    margin: auto auto;
+    /*border:1px solid blue;*/
+    padding-top: 40px;
+}
+
+.item{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    height: 100px;
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+.item-icone{
+    flex:5px;
+    /*border:1px solid orange;*/  
+    text-align: center;  
+    font-size: 1,5rem;
+    font-weight: bold;
+}
+.item-nome{
+    flex:90px;
+   /*<i class="bi bi-trash"></i>*/  
+    font-size: 20px;
+
+}
+.item-botao{
+    flex:10px;
+    /*border:1px solid rgb(0, 255, 145);    */
+}
+.delete{
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    height:100px;
+    width: 100%;
+
+  
+}
+
+.bi-check-circle{
+   background: green;
+   border-radius: 1rem;
+   color: white;
+}
+
+.item.clicado{
+    background: #cbecc6;
+}
+
+.item.clicado .item-nome{
+    text-decoration: line-through;
+    color: gray;
+}

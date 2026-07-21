@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../CSS/verificaridade.css">
+    <meta name="viewport" content="width=tros, initial-scale=1.0">
+    <title>trocar dados</title>
+</head>
+    
+<body>
+
+    <header>
+        <h1 style="text-align: center;"> VERIFICAR IDADE</h1>
+            <p id="info"></p>
+        <div class="container">
+           <div >
+                <p>ano de nascimento: <input type="number" name="txtano" id="txtano" min="0">
+                </p>
+
+                <p>Sexo: 
+                    <input type="radio" name="radsx" id="masc" checked>
+                    <label for="masc">Masculino</label>
+                    <input type="radio" name="radsx" id="fem">
+                    <label for="fem">Feminino</label>
+                </p>
+                <p>
+                    <input type="button" value="verificar" onclick="verificar()">
+                </p>
+           </div>
+
+            <div id="res">
+                Preencha os dados a cima para ver o resultado!<br>
+            </div>
+        </div>
+    </header>
+    <script src="../JS/verificaridade.js"></script>
+</body>
+</html> 

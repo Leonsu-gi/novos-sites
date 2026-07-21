@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body{
+        text-align: center;
+    }
+</style>
+
+<body>
+
+            <h1 style="text-align: center;">VALIDAÇÕES</h1>
+
+
+              <h1>validar campo</h1>
+
+            
+
+          
+                <input type="text" id="nome"  style="padding:50px">
+                <button onclick="verificar()" style="padding: 30px;" >verificar</button>     
+                
+                <p id="test"></p>
+
+
+        
+
+            
+                <script>
+                        function verificar()
+                        {
+                            let nome=document.getElementById('nome');
+                            let test=document.getElementById('test');
+
+                            if(nome.value=="" || nome.value==null)
+                            {
+                                test.innerText="por favor preencha o campo"
+                                test.style.color="red";
+                            }
+                            else{
+                                test.innerText="validacao feita com suceeso"
+                                test.style.color="green"
+                            }
+                            
+                        }                       
+
+                </script>
+            
+                   
+
+             <script>
+              /*       ------VALIDAÇÕES-----
+
+
+               let nome=document.getElementById('nome');
+               
+               let pass=document.getElementById('pass');         
+
+               function validar()
+               {
+                    if(nome.value=="")
+                        {
+                            alert("preencha o nome!")
+                            nome.focus()
+                        }
+                    if(pass.value=="")
+                        {
+                            alert("preencha a passe")
+                            pass.focus()
+                        }
+                    if(nome.value!=="" && pass.value!=="")
+                    {
+                        alert("Login realizado com sucesso")
+                    }
+                    else
+                    {
+                        alert("insira os dados ")
+                    }
+               }*/
+              /*apresentar a posicao
+              var frase=window.prompt("ecreve o que gostarias ");
+              document.write(frase+"<br>");
+              tamanho=frase.length;
+              for (var i=0; i<tamanho;)
+              {
+                document.write("<br> caractere na posicao " +i+ ":"+frase.charAt(i) );
+                i++
+              }
+              document.write("<br><br>primeiro caractere:"+frase.charAt(0)+ "<br>");
+              document.write("ultimo caractere:" +frase.charAt(frase.length-1));
+                */
+                /*
+                alert("isto foi escrito em palmas")
+                document.write("pra aparecer na pagina")
+                */
+
+                
+
+
+                    
+             </script>    
+</body>
+</html>

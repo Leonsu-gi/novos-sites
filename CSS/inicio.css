@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   background-color: rgb(143, 141, 141);
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    background: gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tituloini{
+    margin-top: 1%;
+    width: 300px;
+    height: 50px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: white;    
+}
+.paginas{
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-around;    
+}
+
+.aulas{
+    width: 90px;
+    height: 15px;
+    margin: 2px;
+    display: flex;
+    justify-content: center;    
+    cursor: pointer;
+}
+.aulas:hover{
+     border-bottom: 1px solid black;
+     font-size:medium;
+    
+    }
+
+.container {
+    width: 90%;
+    height: 500px;
+    background: rgb(121, 120, 120);
+    margin: auto;
+}
+
+
+
+
+
+
+    @media(max-width:820px){
+       .paginas{       
+        flex-wrap: wrap;
+       }
+    }
